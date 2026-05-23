@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Precision Target Scope Cross -->
+    <path
+        android:pathData="M 54,16 L 54,92 M 16,54 L 92,54"
+        android:strokeColor="#00FFCC"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+        
+    <!-- Concentric Outer Ring -->
+    <path
+        android:pathData="M 54,26 A 28,28 0 1,1 53.99,26 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4" />
+        
+    <!-- Concentric Inner Circle -->
+    <path
+        android:pathData="M 54,40 A 14,14 0 1,1 53.99,40 Z"
+        android:strokeColor="#00FFCC"
+        android:strokeWidth="3" />
+        
+    <!-- Center Precision Dot -->
+    <path
+        android:pathData="M 54,51 A 3,3 0 1,1 53.99,51 Z"
+        android:fillColor="#FFFFFF" />
+        
+</vector>
